@@ -4,11 +4,8 @@ permissions:
   contents: read
 
 on:
-  merge_group:
   push:
-    branches:
-      - main
-  pull_request:
+    branches: ["hardci300-*"]
 
 jobs:
   check-format:
